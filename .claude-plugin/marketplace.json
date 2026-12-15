@@ -1,0 +1,12 @@
+{
+  "name": "gptease",
+  "owner": { "name": "GPTease Team", "url": "https://gptease.ai" },
+  "metadata": { "description": "GPTease plugins for Claude Code" },
+  "plugins": [
+    {
+      "name": "gptease",
+      "source": "./plugins/gptease",
+      "description": "Read-only GPTease Insights in Claude Code: earnings, subscribers and top fans, plus report skills."
+    }
+  ]
+}

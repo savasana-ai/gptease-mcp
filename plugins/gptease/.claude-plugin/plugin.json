@@ -1,0 +1,9 @@
+{
+  "name": "gptease",
+  "version": "1.0.0",
+  "description": "Read-only GPTease Insights: earnings, subscribers and top fans across OnlyFans, Fansly and LoyalFans, plus report skills.",
+  "author": { "name": "GPTease Team", "url": "https://gptease.ai" },
+  "homepage": "https://gptease.ai/mcp",
+  "repository": "https://github.com/savasana-ai/gptease-mcp",
+  "license": "Apache-2.0"
+}
