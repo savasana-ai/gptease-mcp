@@ -2,14 +2,14 @@
 
 Connect your **GPTease Insights** to Claude, ChatGPT, Cursor, VS Code and any app that supports remote MCP servers. Ask about your earnings, subscribers and top fans across your OnlyFans, Fansly and LoyalFans accounts in plain English.
 
-- **Server URL:** `https://gptease.ai/api/mcp` (Streamable HTTP, OAuth 2.1)
+- **Server URL:** `https://mcp.gptease.ai/mcp` (Streamable HTTP, OAuth 2.1)
 - **Docs and prompts:** https://gptease.ai/mcp
 - **Read-only.** It cannot read or send messages, see vault media, fan notes or AI fan analysis, or change anything.
 
 This repository holds configuration, a Claude Code plugin, skills and example prompts. The server itself is hosted by GPTease.
 
-[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=gptease&config=eyJ1cmwiOiJodHRwczovL2dwdGVhc2UuYWkvYXBpL21jcCJ9)
-[![Add to VS Code](https://img.shields.io/badge/VS_Code-Add_GPTease-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=gptease&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fgptease.ai%2Fapi%2Fmcp%22%7D)
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=gptease&config=eyJ1cmwiOiJodHRwczovL21jcC5ncHRlYXNlLmFpL21jcCJ9)
+[![Add to VS Code](https://img.shields.io/badge/VS_Code-Add_GPTease-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=gptease&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.gptease.ai%2Fmcp%22%7D)
 
 ## Requirements
 
@@ -19,15 +19,15 @@ A GPTease account with Insights and at least one connected creator account. Each
 
 | App | How |
 |---|---|
-| Claude (web, desktop, mobile) | Settings, Connectors, **Add custom connector**, paste `https://gptease.ai/api/mcp`, Connect |
-| ChatGPT | Settings, Apps, Advanced settings, turn on **Developer mode**, create an app with `https://gptease.ai/api/mcp` and OAuth |
-| Claude Code | `claude mcp add --transport http gptease https://gptease.ai/api/mcp` then `/mcp` to sign in |
+| Claude (web, desktop, mobile) | Settings, Connectors, **Add custom connector**, paste `https://mcp.gptease.ai/mcp`, Connect |
+| ChatGPT | Settings, Apps, Advanced settings, turn on **Developer mode**, create an app with `https://mcp.gptease.ai/mcp` and OAuth |
+| Claude Code | `claude mcp add --transport http gptease https://mcp.gptease.ai/mcp` then `/mcp` to sign in |
 | Claude Code plugin | `claude plugin marketplace add savasana-ai/gptease-mcp` then `claude plugin install gptease@gptease` |
-| Cursor | Button above, or `{"mcpServers":{"gptease":{"url":"https://gptease.ai/api/mcp"}}}` in `~/.cursor/mcp.json` |
-| VS Code | Button above, or `{"servers":{"gptease":{"type":"http","url":"https://gptease.ai/api/mcp"}}}` in `.vscode/mcp.json` |
-| Codex CLI | `codex mcp add gptease --url https://gptease.ai/api/mcp` then `codex mcp login gptease` |
-| Gemini CLI | `gemini mcp add --transport http gptease https://gptease.ai/api/mcp` then `/mcp auth gptease` |
-| Other | Remote MCP server, Streamable HTTP, URL `https://gptease.ai/api/mcp`, OAuth |
+| Cursor | Button above, or `{"mcpServers":{"gptease":{"url":"https://mcp.gptease.ai/mcp"}}}` in `~/.cursor/mcp.json` |
+| VS Code | Button above, or `{"servers":{"gptease":{"type":"http","url":"https://mcp.gptease.ai/mcp"}}}` in `.vscode/mcp.json` |
+| Codex CLI | `codex mcp add gptease --url https://mcp.gptease.ai/mcp` then `codex mcp login gptease` |
+| Gemini CLI | `gemini mcp add --transport http gptease https://mcp.gptease.ai/mcp` then `/mcp auth gptease` |
+| Other | Remote MCP server, Streamable HTTP, URL `https://mcp.gptease.ai/mcp`, OAuth |
 
 ## Tools
 
@@ -58,7 +58,7 @@ See [examples/prompts.md](examples/prompts.md). A few to start:
 
 Paste this into Claude Code, Cursor or Codex:
 
-> Add the GPTease MCP server to this app. It is a remote Streamable HTTP server at https://gptease.ai/api/mcp that uses OAuth. Use this app's own command or config file to add it, then tell me how to sign in.
+> Add the GPTease MCP server to this app. It is a remote Streamable HTTP server at https://mcp.gptease.ai/mcp that uses OAuth. Use this app's own command or config file to add it, then tell me how to sign in.
 
 ## Security and privacy
 

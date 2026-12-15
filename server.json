@@ -6,5 +6,5 @@
   "websiteUrl": "https://gptease.ai/mcp",
   "repository": { "url": "https://github.com/savasana-ai/gptease-mcp", "source": "github" },
   "version": "1.0.0",
-  "remotes": [{ "type": "streamable-http", "url": "https://gptease.ai/api/mcp" }]
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.gptease.ai/mcp" }]
 }

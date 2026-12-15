@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "gptease": { "type": "http", "url": "https://gptease.ai/api/mcp" }
+    "gptease": { "type": "http", "url": "https://mcp.gptease.ai/mcp" }
   }
 }
